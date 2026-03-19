@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contacto</title>
+    <link id="tema" rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <h1>📱 Contacto de Amigos</h1>
+    <button onclick="cambiarTema()">💖 Cambiar estilo</button>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="galeria.html">Galería</a>
+</nav>
+
+<section>
+    <article>
+       <h2>Lista de contactos</h2>
+
+       <table border="1">
+         <tr>
+        <th>Alondra Godoy</th>
+        <th>a._.gdoy14</th>
+        <th>9331392902</th>
+    </tr>
+
+    <tr>
+        <td>Valeria</td>
+        <td>cos_Val07</td>
+        <td>9331105796</td>
+    </tr>
+
+    <tr>
+        <td>Jesus</td>
+        <td>jes._.us7</td>
+        <td>9331563362</td>
+    </tr>
+
+    <tr>
+        <td>Andrea Yazury</td>
+        <td>zayu6716</td>
+        <td>9331321705</td>
+    </tr>
+
+    <tr>
+        <td>Efren</td>
+        <td>efren.idk17</td>
+        <td>9331352754</td>
+    </tr>
+
+    <tr>
+        <td>Clara Aileen</td>
+        <td>maruchan con queso</td>
+        <td>9331354319</td>
+    </tr>
+
+</table>
+        </article>
+</section>
+
+<footer>
+    <p>Hecho con 💖 por Alondra Godoy Trejo - 2026</p>
+</footer>
+
+<script>
+function cambiarTema() {
+    let tema = document.getElementById("tema");
+
+    if (tema.getAttribute("href") === "estilos.css") {
+        tema.setAttribute("href", "estilos-femenino.css");
+    } else {
+        tema.setAttribute("href", "estilos.css");
+    }
+}
+</script>
+
+</body>
+</html>

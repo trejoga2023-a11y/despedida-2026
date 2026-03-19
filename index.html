@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Despedida 2026</title>
+    <link id="tema" rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <h1>✨ Despedida Generación 2026 ✨</h1>
+    <button onclick="cambiarTema()">💖 Cambiar estilo</button>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="galeria.html">Galería</a>
+</nav>
+
+<section>
+    <article>
+        <h2>Un capítulo mas que termina...</h2>
+       <p>
+Hoy cerramos una etapa muy importante en nuestras vidas: la graduación. No es solo el final de 
+un camino, sino el inicio de nuevos sueños, retos y oportunidades.
+Nos despedimos de momentos, amistades y experiencias que marcaron quiénes somos, llevando con nosotros 
+recuerdos que siempre nos acompañarán. Este adiós no es un final, sino el comienzo de todo lo que está por venir.
+        </p>
+
+        <h3>Momentos que marcaron nuestra historia</h3>
+
+<div class="contenedor-cards">
+
+    <div class="card">
+        <img src="img/primer_dia.jpeg">
+        <p>El primer día lleno de nervios y nuevas caras</p>
+    </div>
+
+    <div class="card">
+        <img src="img/amistad.jpeg">
+        <p>Las risas que hacían cada clase inolvidable</p>
+    </div>
+
+    <div class="card">
+        <img src="img/trabajo.jpeg">
+        <p>Los trabajos a última hora</p>
+    </div>
+
+</div>
+
+        <img src="img/amigas.jpeg" width="300">
+    </article>
+</section>
+
+<footer>
+    <p>Hecho con 💖 por Alondra Godoy Trejo - 2026</p>
+</footer>
+
+<script>
+function cambiarTema() {
+    let tema = document.getElementById("tema");
+
+    if (tema.getAttribute("href") === "estilos.css") {
+        tema.setAttribute("href", "estilos-femenino.css");
+    } else {
+        tema.setAttribute("href", "estilos.css");
+    }
+}
+</script>
+
+</body>
+</html>

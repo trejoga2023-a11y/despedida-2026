@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Galería</title>
+    <link id="tema" rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <h1>📸 Galería de Recuerdos</h1>
+    <button onclick="cambiarTema()">💖 Cambiar estilo</button>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="galeria.html">Galería</a>
+</nav>
+
+<section>
+    <article>
+        <h2>Nuestros mejores momentos</h2>
+
+        <img src="img/like.jpeg" width="200">
+        <img src="img/amigos.jpeg" width="200">
+        <img src="img/aprobados.jpeg" width="200">
+        <img src="img/guitarra.jpeg" width="200">
+        <img src="img/festival.jpeg" width="200">
+        <img src="img/la_rara.jpeg" width="200">
+        <img src="img/caminata.jpeg" width="200">
+        <img src="img/cuatro.jpeg" width="200">
+        <img src="img/gaticas.jpeg" width="200">
+        <img src="img/negro.jpeg" width="200">
+        <img src="img/abacho.jpeg" width="200">
+        <img src="img/valentin.jpeg" width="200">
+    </article>
+</section>
+
+<footer>
+    <p>Hecho con 💖 por Alondra Godoy Trejo - 2026</p>
+</footer>
+
+<script>
+function cambiarTema() {
+    let tema = document.getElementById("tema");
+
+    if (tema.getAttribute("href") === "estilos.css") {
+        tema.setAttribute("href", "estilos-femenino.css");
+    } else {
+        tema.setAttribute("href", "estilos.css");
+    }
+}
+</script>
+
+</body>
+</html>
